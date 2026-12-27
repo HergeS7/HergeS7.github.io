@@ -1,0 +1,10 @@
+node_modules/
+dist/
+build/
+.astro/
+.next/
+.env
+.env.*
+.DS_Store
+media-src/*
+!media-src/.gitkeep
