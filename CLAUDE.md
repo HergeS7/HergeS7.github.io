@@ -4,7 +4,7 @@ Site portfolio personnel : consultant en stratégie avec un angle IA et transfor
 
 ## Méthode
 
-Charger le skill `site-playbook` au début de chaque phase. Phase en cours : **2, contenu et pages** (agent John). Phases 0 et 1 validées.
+Charger le skill `site-playbook` au début de chaque phase. Phase en cours : **3, design system** (agent Sally). Phases 0, 1 et 2 validées.
 Règles immuables : `docs/constitution.md`. Les lire avant de coder.
 
 ## Documents

@@ -23,13 +23,20 @@ Une question à la fois. Quand elle est tranchée, la réponse part dans le docu
 
 À fournir par Serge, dans les premiers jours :
 - [ ] Ton CV actuel (PDF ou Word), pour les compétences et le parcours.
-- [ ] Projets à montrer, ordre, limites de confidentialité. Pour chacun, la fiche du brief (section 6) : contexte, problème, approche, rôle réel, livrable, résultat, confidentialité.
-- [ ] Photos et vidéos de toi disponibles (à déposer dans `media-src/`, que Claude ne lit pas).
+- [x] ~~Projets à montrer et ordre~~ → 180DC, MTSPRO (ERP, PMO advisor), BAIC (IA) (02-prd, section 4)
+- [x] ~~Fiche de chaque projet~~ → reçues le 28/12, reconstituées par IA, à relire (02-prd, sections 4.1 à 4.3)
+- [x] ~~Intitulé du rôle sur chaque projet~~ → fusion de tes réponses et des fiches (02-prd, section 4)
+- [ ] Chiffre de résultat côté client : 180DC (partenariats, montant, rendez-vous ?) et MTSPRO (écart de stock, erreurs, temps ?)
+- [ ] Noms fictifs des deux clients (180DC, MTSPRO)
+- [x] ~~« La bonne question » de chaque projet~~ → choisies pour les trois projets (02-prd, sections 4.1 à 4.3)
+- [ ] BAIC : livrables montrables sans limite ?
+- [x] ~~Photos disponibles~~ → toutes disponibles selon Serge, dans `media-src/` (02-prd, section 6)
 
 À trancher avec John :
-- [ ] Canal du contact : formulaire, e-mail ou LinkedIn ?
-- [ ] CV : une seule version ou deux (stratégie / transformation digitale) ?
-- [ ] Engagements (180DC, BAIC, Centrale Diversity Council) : section séparée ou intégrés aux projets ?
-- [ ] Personnalité (sport, convictions) : que montrer, en v1 ou v2 ?
-- [ ] Projets non aboutis : en v1, en v2, ou pas du tout ?
-- [ ] Preuves tierces : lesquelles sont récupérables d'ici le 11 janvier ?
+- [x] ~~Canal du contact~~ → e-mail (avec « Copier l'adresse ») et LinkedIn ; formulaire en v2 (02-prd, section 5)
+- [ ] Adresse e-mail à afficher sur le site, et adresse de ton profil LinkedIn
+- [x] ~~CV : une ou deux versions~~ → une seule, en FR et en EN (02-prd, section 5)
+- [ ] Engagements (180DC, BAIC, Centrale Diversity Council) : par défaut dans « Parcours » (02-prd, section 2). Bloc à part si résultats chiffrables → fournir ces résultats (personnes formées, partenariats signés, etc.).
+- [x] ~~Personnalité : v1 ou v2~~ → « Souhaitable » : en v1 si prêt le 4 janvier, sinon v2 (02-prd, section 7)
+- [x] ~~Projets non aboutis~~ → « Plus tard », v2 (02-prd, section 7)
+- [ ] Preuves tierces : « Souhaitable », à fournir avant le 4 janvier sinon v2 (02-prd, section 7) — lesquelles peux-tu récupérer ?
