@@ -2,7 +2,7 @@
 
 > Document de travail — Phase 0 (cadrage)
 > Dernière mise à jour : 2026-12-28
-> Statut : cadrage complet, en attente de validation par Serge. Le CV et les projets seront traités en phase 2.
+> Statut : **validé par Serge le 2026-12-28** (fin de la phase 0). Le CV et les projets sont traités en phase 2.
 
 ---
 
@@ -144,7 +144,7 @@ La variété des missions est le fil lui-même. Un consultant junior se construi
 | Q4 | Où partent ceux qui ne contactent pas ? | Abandon | Page ou section à retravailler en priorité |
 | Q5 | D'où viennent les visiteurs (LinkedIn, lien de candidature, recherche) ? | Arrive | Canal sur lequel investir |
 
-**Indicateurs de succès :** messages reçus via « Me contacter », téléchargements du CV, projets ouverts, clics de contact. [PROPOSITION DE MARY, À CONFIRMER : fixer les seuils chiffrés après le premier mois de données, faute de base de comparaison aujourd'hui.]
+**Indicateurs de succès :** messages reçus via « Me contacter », téléchargements du CV, projets ouverts, clics de contact. Les seuils chiffrés seront fixés après le premier mois de données, faute de base de comparaison aujourd'hui.
 
 **Écarté :** « profil des visiteurs ». Identifier une personne ou son entreprise sans son accord est contraire à la constitution (règle 13). On mesure la provenance (Q5), l'appareil et le pays, pas l'identité.
 
@@ -169,7 +169,7 @@ La variété des missions est le fil lui-même. Un consultant junior se construi
 - **Langues :** FR/EN dès la mise en ligne (section 10).
 - **Confidentialité :** voir section 14 et la constitution.
 
-**Ce que le délai implique** [PROPOSITIONS DE MARY, À CONFIRMER] :
+**Ce que le délai implique** (validé le 2026-12-28) :
 - Le goulot d'étranglement n'est pas le code mais le contenu fourni par Serge : CV, projets (fiche de la section 6), photos. Ils doivent arriver dans les premiers jours.
 - La v1 se limite à l'indispensable : accueil, projets, contact/CV, dans les deux langues. Les idées « souhaitables » (projets non aboutis, personnalité, preuves tierces) passent en v2 si elles ne sont pas prêtes à temps.
 - Pas de vidéo produite spécialement pour le site en v1 ; on part des photos existantes.
