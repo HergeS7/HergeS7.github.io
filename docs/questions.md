@@ -4,10 +4,10 @@ Une question à la fois. Quand elle est tranchée, la réponse part dans le docu
 
 ## Phase 0, cadrage
 
-- [ ] Cible prioritaire : cabinets de conseil en stratégie, entreprises tech, ou les deux ?
-- [ ] Langue(s) du site : français, anglais, bilingue ?
-- [ ] Que doit faire le visiteur en partant (te contacter, télécharger le CV, autre) ?
-- [ ] Quelles questions veux-tu pouvoir trancher grâce aux données de visite ?
+- [x] ~~Cible prioritaire~~ → RH de cabinet, manager opérationnel, recruteur en sourcing (brief, section 13)
+- [x] ~~Langue(s) du site~~ → bilingue FR/EN dès la mise en ligne (brief, section 10)
+- [x] ~~Action du visiteur en partant~~ → « Me contacter » d'abord, CV en second (brief, section 11)
+- [x] ~~Questions pour les données de visite~~ → Q1 à Q5 (brief, section 12)
 
 ## Phase 4, architecture
 
