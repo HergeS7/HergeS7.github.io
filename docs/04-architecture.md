@@ -34,7 +34,8 @@ sources:
   - Webflow et Framer : payants dès qu'on utilise son propre nom de domaine, et moins maîtrisables pour la mesure et le consentement.
   - HTML écrit à la main : chaque projet ajouté serait recopié dans les deux langues, avec un risque d'erreur.
 - **Réserve :** si les références visuelles de Serge sont un modèle Framer ou Webflow complet, ce choix est à revoir.
-- **Versions :** fixées au moment de l'installation (phase 6) et notées ici. Rien n'est installé avant la fin de la phase 4 (CLAUDE.md).
+- **Versions installées (S-01, 2026-12-30) :** Astro 7.5.5 ; React 19.3.1 (avec `@astrojs/react` 7.1.11) ; Tailwind CSS 4.3.5 (avec `@tailwindcss/vite` 4.3.5) ; Node.js 24.19.0 et npm 11.17.0 sur l'ordinateur de Serge. Les versions exactes sont figées dans `package-lock.json`.
+  - *Alertes `npm audit` à l'installation :* 6 (dans `svgo`, `css-what`, `domutils`, outils utilisés seulement pendant la construction, sur nos propres fichiers ; rien n'en part dans le site publié). La correction proposée revient à Astro 5 : écartée. À revoir en phase 7.
 
 ## 2. Hébergement et adresse du site
 

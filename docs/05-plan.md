@@ -43,7 +43,7 @@ sources:
 ## 2. Bloc A · socle, pages et mesure (sans décision visuelle)
 
 ### S-01 · Installer Astro dans ce dépôt
-- [ ] Fait
+- [x] Fait (2026-12-30)
 - **Contexte :** 04-architecture, sections 1 et 4.
 - **Fichiers :** `package.json`, `astro.config.mjs`, `tsconfig.json`, `src/pages/index.astro` (page vide), `CLAUDE.md` (commandes confirmées), `04-architecture.md` (versions installées).
 - **Fait quand :** `npm run build` passe ; `npm run dev` affiche la page vide (capture) ; les versions d'Astro, React et Tailwind sont notées dans `04-architecture.md`.

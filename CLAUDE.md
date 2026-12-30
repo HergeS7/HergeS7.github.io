@@ -4,7 +4,7 @@ Site portfolio personnel : consultant en stratégie avec un angle IA et transfor
 
 ## Méthode
 
-Charger le skill `site-playbook` au début de chaque phase. Phase en cours : **6, construction** (agent Amelia), bloc A du plan (`docs/05-plan.md`), à commencer par S-01. Phases 0, 1, 2, 4 et 5 validées. Le bloc B (design) attend la maquette validée. Phase 3 (design system, Sally) ouverte en parallèle : maquette v1 refusée, Serge doit fournir ses références visuelles.
+Charger le skill `site-playbook` au début de chaque phase. Phase en cours : **6, construction** (agent Amelia), bloc A du plan (`docs/05-plan.md`) : S-01 faite, prochaine story S-02. Phases 0, 1, 2, 4 et 5 validées. Le bloc B (design) attend la maquette validée. Phase 3 (design system, Sally) ouverte en parallèle : maquette v1 refusée, Serge doit fournir ses références visuelles.
 Règles immuables : `docs/constitution.md`. Les lire avant de coder.
 
 ## Documents
@@ -18,9 +18,9 @@ Règles immuables : `docs/constitution.md`. Les lire avant de coder.
 
 Décidé en phase 4 (`docs/04-architecture.md`) : Astro, React et Tailwind CSS seulement là où un composant les demande, publié sur GitHub Pages (`herges7.github.io`, dépôt `HergeS7.github.io`) par GitHub Actions. Mesure : PostHog Cloud EU, chargé seulement après consentement.
 
-Rien n'est installé avant la phase 6. Commandes prévues (standard d'Astro, à confirmer et compléter à l'installation) :
-- `npm run dev` : site en local pendant le travail
-- `npm run build` : construction du site (doit passer sans erreur avant chaque commit)
+Installé en S-01 le 2026-12-30 (versions dans `docs/04-architecture.md`, section 1). Commandes confirmées :
+- `npm run dev` : site en local pendant le travail (http://localhost:4321)
+- `npm run build` : construction du site dans `dist/` (doit passer sans erreur avant chaque commit)
 - `npm run preview` : aperçu du site construit
 
 ## Façon de travailler avec Serge
