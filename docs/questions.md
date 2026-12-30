@@ -49,3 +49,7 @@ Une question à la fois. Quand elle est tranchée, la réponse part dans le docu
 - [ ] E4 · Une troisième couleur, « celle qui fait la différence » ?
 - [ ] E5 · Les dégradés de ta section 1 sont-ils autorisés ?
 - [ ] E8 · Que veut dire « rabbit photo timber / photos avec des lunettes (pâté rouge) » ?
+
+## Phase 5, découpage
+
+- [x] ~~Bloc A avant la maquette~~ → oui (05-plan, section 5 ; constitution, règle 11)

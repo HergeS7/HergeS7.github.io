@@ -4,12 +4,12 @@ Site portfolio personnel : consultant en stratégie avec un angle IA et transfor
 
 ## Méthode
 
-Charger le skill `site-playbook` au début de chaque phase. Phase en cours : **5, découpage** (agent Sofia), pas encore commencée. Phases 0, 1, 2 et 4 validées. Phase 3 (design system, Sally) ouverte en parallèle : maquette v1 refusée, Serge doit fournir ses références visuelles.
+Charger le skill `site-playbook` au début de chaque phase. Phase en cours : **6, construction** (agent Amelia), bloc A du plan (`docs/05-plan.md`), à commencer par S-01. Phases 0, 1, 2, 4 et 5 validées. Le bloc B (design) attend la maquette validée. Phase 3 (design system, Sally) ouverte en parallèle : maquette v1 refusée, Serge doit fournir ses références visuelles.
 Règles immuables : `docs/constitution.md`. Les lire avant de coder.
 
 ## Documents
 
-- `docs/00-brief.md` … `docs/08-deploiement.md` : un document par phase (voir le playbook).
+- `docs/00-brief.md` … `docs/08-deploiement.md` (le plan de la phase 5 est `docs/05-plan.md`) : un document par phase (voir le playbook).
 - `docs/questions.md` : questions ouvertes pour Serge.
 - `docs/design/base-connaissances.md` : base de connaissances design fournie par Serge. À lire avant toute maquette, tout composant ou toute décision visuelle. Ne pas la modifier sans son accord ; ses écarts avec les décisions sont suivis dans `docs/03-design-system.md`, section 1 bis.
 - Lire un document seulement quand la tâche en a besoin.

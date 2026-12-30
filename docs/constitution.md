@@ -33,4 +33,5 @@ Règles immuables. Une règle ne change que si Serge le décide, et le changemen
 
 11. Aucune phase ne commence sans validation écrite de la précédente.
     - *Exception décidée par Serge le 2026-12-28 :* la phase 4 (architecture) commence alors que la phase 3 (design system) reste ouverte, en attente des références visuelles de Serge. La maquette de l'accueil doit tout de même être validée avant tout code de production (phase 6).
+    - *Précision décidée par Serge le 2026-12-30 :* le bloc A du plan (`docs/05-plan.md`, stories S-01 à S-09 : socle, publication, langues, structure des pages sans habillage, contact, consentement, mesure) peut être construit avant la validation de la maquette, car il ne contient aucun choix visuel. Le bloc B (design, S-10 à S-17) reste bloqué jusqu'à cette validation.
 12. Aucun secret (clé API, mot de passe) dans le repo.
