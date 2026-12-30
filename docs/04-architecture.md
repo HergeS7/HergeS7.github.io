@@ -51,6 +51,10 @@ sources:
   - Dans les deux cas, les liens déjà diffusés doivent être mis à jour : mieux vaut trancher avant la diffusion du 11 janvier 2027.
 - *Écarté pour l'instant :* un nom de domaine personnel.
 - **Déploiement :** automatique à chaque envoi sur la branche principale, par GitHub Actions (gratuit). Détail en section 4.
+- **Dépôt public, `docs/` compris. Décidé par Serge le 2026-12-30 (S-02).** GitHub Pages gratuit exige un dépôt public : `docs/`, `.claude/` et `_bmad/` y sont lisibles par tous.
+  - **Pourquoi :** aucun nom réel de client n'y figure (02-prd, section 4), et la méthode de travail avec l'IA peut servir de preuve du positionnement « consultant augmenté ».
+  - **Conséquence acceptée :** ce qui est publié reste dans l'historique de git, même si on le retire plus tard. Rien de confidentiel ne doit entrer dans `docs/` (constitution, règle 2).
+  - *Écarté :* sortir `docs/` du dépôt (les documents ne seraient plus sauvegardés ni suivis).
 
 ## 3. Langues et adresses des pages
 

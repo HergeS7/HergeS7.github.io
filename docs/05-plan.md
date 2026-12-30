@@ -53,7 +53,7 @@ sources:
 - **Contexte :** 04-architecture, sections 2 et 4.
 - **Fichiers :** `.github/workflows/deploy.yml`.
 - **À faire par toi avant :** créer le dépôt `HergeS7.github.io` sur GitHub et activer GitHub Pages par GitHub Actions (je te guide pas à pas). L'envoi du code sur GitHub se fait avec ton accord.
-- **Point à décider avec toi pendant la story :** GitHub Pages gratuit exige un dépôt **public**. Le dossier `docs/` contient tes fiches de projet et les décisions ; il serait lisible par tous. Deux options : le garder (aucun nom réel de client n'y figure, 02-prd section 4) ou le sortir du dépôt publié.
+- **Point à décider avec toi pendant la story :** GitHub Pages gratuit exige un dépôt **public**. Le dossier `docs/` contient tes fiches de projet et les décisions ; il serait lisible par tous. Deux options : le garder (aucun nom réel de client n'y figure, 02-prd section 4) ou le sortir du dépôt publié. **Décidé par Serge le 2026-12-30 : `docs/` reste public** (04-architecture, section 2).
 - **Fait quand :** l'exécution GitHub Actions est verte (`gh run list`) et `https://herges7.github.io` répond 200 (`curl -I`).
 
 ### S-03 · Deux langues et sélecteur FR · EN
