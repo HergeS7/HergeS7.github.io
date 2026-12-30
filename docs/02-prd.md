@@ -28,6 +28,8 @@ Ce document dit ce que contient le site, page par page et section par section. I
 
 Le contact et le CV sont une section de l'accueil, pas une page à part. Les adresses exactes des pages (et la façon de passer d'une langue à l'autre) sont décidées en phase 4 (architecture).
 
+**Ajout du 2026-12-30 (phase 4, validé par Serge) :** une page « Confidentialité » (FR) / « Privacy » (EN), exigée par la mesure d'audience. Elle dit ce qui est mesuré et pourquoi, et permet de modifier son choix de consentement. Détail : `04-architecture.md`, sections 4 et 5.
+
 **Pourquoi :**
 - Le recruteur fait défiler, il ne cherche pas : il voit l'essentiel sans menu à explorer.
 - Une page par projet permet de mesurer quels projets sont ouverts et lus jusqu'au résultat (brief, question Q2).

@@ -32,4 +32,5 @@ Règles immuables. Une règle ne change que si Serge le décide, et le changemen
 ## Méthode
 
 11. Aucune phase ne commence sans validation écrite de la précédente.
+    - *Exception décidée par Serge le 2026-12-28 :* la phase 4 (architecture) commence alors que la phase 3 (design system) reste ouverte, en attente des références visuelles de Serge. La maquette de l'accueil doit tout de même être validée avant tout code de production (phase 6).
 12. Aucun secret (clé API, mot de passe) dans le repo.

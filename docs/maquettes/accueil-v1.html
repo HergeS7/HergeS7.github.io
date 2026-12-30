@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maquette accueil v1 · Serge-Désiré Zola</title>
+<!-- Maquette de travail (phase 3). Pas du code de production : en phase 6, les polices seront hébergées avec le site. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&display=swap">
+<style>
+:root{
+  --fond:#FAFAF7; --encre:#1A1A18; --gris:#5C5C58; --filet:#DDDDD5;
+  --accent:#A63D1F; --accent-fonce:#8A3218; --nuit:#141B2E;
+  --serif:"Source Serif 4", Georgia, serif; --sans:Inter, "Helvetica Neue", Arial, sans-serif;
+  --marge:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--fond);color:var(--encre);font-family:var(--sans);font-size:17px;line-height:1.6}
+a{color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--accent-fonce)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.etiquette{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gris)}
+.serif{font-family:var(--serif)}
+.bouton{display:inline-block;font:500 15px/1 var(--sans);padding:15px 22px;border-radius:4px;text-decoration:none;transition:background .15s}
+.bouton-principal{background:var(--accent);color:#fff}
+.bouton-principal:hover{background:var(--accent-fonce);color:#fff}
+.bouton-secondaire{color:var(--encre);border:1px solid #9A9A92;padding:14px 21px}
+.bouton-secondaire:hover{border-color:var(--encre);color:var(--encre)}
+
+/* Barre de la maquette (hors design) */
+.barre-maquette{background:#ECEAE3;font-size:13px;color:var(--encre);padding:10px var(--marge);display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;border-bottom:1px solid var(--filet)}
+.barre-maquette button{font:inherit;background:#fff;border:1px solid #B9B7AE;border-radius:4px;padding:5px 10px;cursor:pointer}
+.barre-maquette button[aria-pressed="true"]{background:var(--encre);color:#fff;border-color:var(--encre)}
+
+/* En-tête */
+header{display:flex;justify-content:space-between;align-items:center;padding:22px var(--marge);gap:20px}
+.nom{font-family:var(--serif);font-size:19px;color:var(--encre);text-decoration:none}
+nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-size:15px}
+nav a{color:var(--encre);text-decoration:none}
+nav a:hover{color:var(--accent)}
+.langue{font-size:14px;color:var(--gris)} .langue b{color:var(--encre);font-weight:500}
+
+/* Premier écran */
+.hero{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,3.2fr);gap:clamp(24px,5vw,80px);padding:clamp(48px,9vw,120px) var(--marge) clamp(64px,10vw,140px);align-items:end}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(42px,6.4vw,92px);line-height:1.02;letter-spacing:-.015em;margin:18px 0 28px;max-width:13ch}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.appui{font-size:19px;color:var(--gris);margin:0 0 40px;max-width:34ch}
+.actions{display:flex;flex-wrap:wrap;gap:14px}
+.portrait{aspect-ratio:4/5;background:#D9D6CE;display:flex;align-items:flex-end;padding:14px;font-size:12px;color:var(--gris);transform:translateY(-22%)}
+
+/* Projets */
+section{padding:0 var(--marge)}
+.titre-section{display:flex;gap:24px;align-items:baseline;border-top:1px solid var(--filet);padding-top:22px;margin-bottom:48px}
+.titre-section h2{font-family:var(--serif);font-weight:400;font-size:clamp(28px,3vw,40px);margin:0}
+.projets{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(32px,5vw,72px);padding-bottom:clamp(80px,10vw,140px)}
+.projet{text-decoration:none;color:inherit;display:block}
+.projet .visuel{background:#E4E1D9;display:flex;align-items:flex-end;padding:12px;font-size:12px;color:var(--gris)}
+.projet-phare .visuel{aspect-ratio:16/10}
+.projet .question{font-family:var(--serif);color:var(--encre);line-height:1.2;margin:14px 0 18px}
+.projet-phare .question{font-size:clamp(26px,2.6vw,36px);max-width:22ch}
+.projet-petit .question{font-size:22px}
+.chiffre{font-family:var(--serif);color:var(--accent);line-height:1;margin:0}
+.projet-phare .chiffre{font-size:clamp(56px,6vw,88px)}
+.projet-petit .chiffre{font-size:44px}
+.chiffre-legende{font-size:15px;color:var(--gris);margin:6px 0 18px}
+.lire{font-size:15px;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.projet:hover .question{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.colonne-droite{display:flex;flex-direction:column;gap:64px;padding-top:clamp(40px,9vw,140px)}
+.projet-petit .visuel{aspect-ratio:3/2}
+.meta{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:18px}
+.meta span{white-space:nowrap}
+
+/* Façon de travailler */
+.facon{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,6fr) minmax(0,1fr);padding-bottom:clamp(80px,10vw,140px)}
+.facon .intro{grid-column:2;font-family:var(--serif);font-size:clamp(24px,2.4vw,32px);line-height:1.3;margin:0 0 56px}
+.facon ol{grid-column:2;list-style:none;margin:0;padding:0;counter-reset:e}
+.facon li{counter-increment:e;display:grid;grid-template-columns:64px 1fr;padding:22px 0;border-top:1px solid var(--filet)}
+.facon li::before{content:counter(e,decimal-leading-zero);font-family:var(--serif);color:var(--gris);font-size:20px}
+.facon li strong{font-weight:500}
+.ia{grid-column:2;margin:40px 0 0;padding-left:20px;border-left:2px solid var(--accent);color:var(--gris);max-width:52ch}
+
+/* Parcours */
+.parcours{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,5fr);gap:clamp(32px,6vw,96px);padding-bottom:clamp(80px,10vw,140px)}
+.ligne{display:grid;grid-template-columns:130px 1fr;gap:16px;padding:18px 0;border-top:1px solid var(--filet)}
+.ligne .quand{font-size:14px;color:var(--gris)}
+.ligne h3{font-family:var(--serif);font-weight:400;font-size:21px;margin:0 0 2px}
+.ligne p{margin:0;color:var(--gris);font-size:15px}
+.photo-parcours{display:none;aspect-ratio:4/5;background:var(--nuit);color:#C9CCD6;font-size:12px;padding:14px;align-items:flex-end;margin-top:48px}
+.avec-photo-parcours .photo-parcours{display:flex}
+
+/* Contact */
+.contact{position:relative;padding:0}
+.contact-fond{min-height:640px;background:var(--nuit);display:flex;align-items:flex-end;justify-content:flex-start;padding:clamp(40px,7vw,96px) var(--marge)}
+.contact-legende-photo{position:absolute;top:18px;right:var(--marge);font-size:12px;color:#C9CCD6;max-width:40ch;text-align:right}
+.carte{background:var(--fond);padding:clamp(28px,4vw,48px);max-width:560px;width:100%}
+.carte h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.4vw,46px);line-height:1.1;margin:10px 0 18px}
+.carte p{color:var(--gris);margin:0 0 28px}
+.adresse{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 24px;font-size:16px}
+.adresse code{font-family:var(--sans);background:#ECEAE3;padding:6px 10px}
+.copier{font:500 14px var(--sans);background:none;border:1px solid #9A9A92;border-radius:4px;padding:6px 12px;cursor:pointer;color:var(--encre)}
+.sans-photo .contact-fond{background:var(--fond);border-top:1px solid var(--filet)}
+.sans-photo .contact-legende-photo{display:none}
+.sans-photo .carte{padding-left:0}
+
+footer{padding:28px var(--marge);font-size:14px;color:var(--gris);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.afournir{background:#F3E3DC;color:#7A2C15;padding:1px 5px;font-size:.85em}
+
+@media (max-width:820px){
+  nav ul{display:none}
+  .hero{grid-template-columns:1fr}
+  .portrait{transform:none;max-width:260px;margin-left:auto}
+  .projets,.parcours{grid-template-columns:1fr}
+  .colonne-droite{padding-top:0;gap:48px}
+  .facon{grid-template-columns:1fr}
+  .facon .intro,.facon ol,.ia{grid-column:1}
+  .ligne{grid-template-columns:1fr;gap:4px}
+  .contact-fond{min-height:auto;padding-top:220px}
+}
+</style>
+</head>
+<body>
+
+<div class="barre-maquette" role="region" aria-label="Réglages de la maquette">
+  <span><b>Maquette v1</b>, hors design. Photo de la mosquée Hassan II :</span>
+  <button type="button" data-photo="contact" aria-pressed="true">Dans Contact</button>
+  <button type="button" data-photo="parcours" aria-pressed="false">Dans Parcours</button>
+  <button type="button" data-photo="aucune" aria-pressed="false">Aucune</button>
+  <span>Les surlignages <span class="afournir">orangés</span> = contenu à fournir.</span>
+</div>
+
+<header>
+  <a class="nom" href="#">Serge-Désiré Zola</a>
+  <nav aria-label="Navigation principale">
+    <ul>
+      <li><a href="#projets">Projets</a></li>
+      <li><a href="#facon">Ma façon de travailler</a></li>
+      <li><a href="#parcours">Parcours</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <span class="langue"><b>FR</b> · EN</span>
+</header>
+
+<main>
+  <div class="hero">
+    <div>
+      <p class="etiquette">Consultant en stratégie et transformation digitale, augmenté par l'IA</p>
+      <h1>L'IA fait l'analyse. Moi, je trouve <em>la bonne question.</em></h1>
+      <p class="appui">20 % d'effort bien placé, 80 % de l'impact.</p>
+      <div class="actions">
+        <a class="bouton bouton-principal" href="#contact">Me contacter</a>
+        <a class="bouton bouton-secondaire" href="#">Télécharger le CV</a>
+      </div>
+    </div>
+    <div class="portrait" role="img" aria-label="Emplacement du portrait de Serge">Portrait (media-src)</div>
+  </div>
+
+  <section id="projets" aria-labelledby="t-projets">
+    <div class="titre-section"><span class="etiquette">01</span><h2 id="t-projets">Projets</h2></div>
+    <div class="projets">
+      <a class="projet projet-phare" href="#">
+        <div class="visuel">Livrable flouté · base des ONG</div>
+        <div class="meta"><span class="etiquette">180DC · Casablanca</span><span class="etiquette">Pilote de la mission</span></div>
+        <p class="question">« Parmi des milliers d'acteurs, lesquels ont une vraie raison de financer cette ONG ? »</p>
+        <p class="chiffre">1 400</p>
+        <p class="chiffre-legende">ONG cartographiées, pour que l'ONG sache enfin qui approcher en premier.</p>
+        <span class="lire">Lire le projet</span>
+      </a>
+      <div class="colonne-droite">
+        <a class="projet projet-petit" href="#">
+          <div class="visuel">Livrable flouté · modèle BPMN</div>
+          <div class="meta"><span class="etiquette">MTSPRO · Maroc</span><span class="etiquette">PMO advisor</span></div>
+          <p class="question">« Le problème vient-il de l'outil, ou de processus que personne n'a jamais écrits ? »</p>
+          <p class="chiffre">9</p>
+          <p class="chiffre-legende">phases du cycle de vente cartographiées.</p>
+          <span class="lire">Lire le projet</span>
+        </a>
+        <a class="projet projet-petit" href="#">
+          <div class="visuel">Livrable · programme de 24 semaines</div>
+          <div class="meta"><span class="etiquette">BAIC · Bénin</span><span class="etiquette">Co-responsable formation</span></div>
+          <p class="question">« Comment former à l'IA des gens qui n'ont pas le même point de départ ? »</p>
+          <p class="chiffre">49</p>
+          <p class="chiffre-legende">participants, 10 formateurs bénévoles coordonnés.</p>
+          <span class="lire">Lire le projet</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="facon" aria-labelledby="t-facon">
+    <div class="titre-section"><span class="etiquette">02</span><h2 id="t-facon">Ma façon de travailler</h2></div>
+    <div class="facon">
+      <p class="intro">Ce que vous venez de voir dans les projets suit toujours le même chemin. <span class="afournir">texte de travail, à relire</span></p>
+      <ol>
+        <li><span><strong>Écouter les équipes métiers.</strong> Leurs frustrations disent où chercher.</span></li>
+        <li><span><strong>Déceler le vrai problème</strong> derrière les symptômes.</span></li>
+        <li><span><strong>Structurer</strong> l'analyse avec le cadre adapté.</span></li>
+        <li><span><strong>Viser la solution 20/80</strong> : le maximum d'impact pour le minimum d'effort.</span></li>
+      </ol>
+      <p class="ia">L'IA prend le travail à faible valeur. Je garde ce que l'humain fait mieux : comprendre le contexte, reformuler ce que le client n'arrive pas à dire, structurer la réflexion.</p>
+    </div>
+  </section>
+
+  <section id="parcours" aria-labelledby="t-parcours">
+    <div class="titre-section"><span class="etiquette">03</span><h2 id="t-parcours">Parcours</h2></div>
+    <div class="parcours" id="bloc-parcours">
+      <div>
+        <div class="ligne"><span class="quand">En cours</span><div><h3>École Centrale Casablanca</h3><p>Data Science &amp; Digitalisation, dernière année</p></div></div>
+        <div class="ligne"><span class="quand">Août – déc. 2025</span><div><h3>MTSPRO</h3><p>PMO advisor, stage de césure</p></div></div>
+        <div class="ligne"><span class="quand"><span class="afournir">dates</span></span><div><h3>JESA / OCP</h3><p>Supply chain industrielle <span class="afournir">intitulé</span></p></div></div>
+        <div class="photo-parcours" role="img" aria-label="Emplacement de la photo de la mosquée Hassan II">Photo : mosquée Hassan II, heure bleue (source et droits à fournir)</div>
+      </div>
+      <div>
+        <div class="ligne"><span class="quand"><span class="afournir">dates</span></span><div><h3>180DC ECC</h3><p>Business Development, Partnerships &amp; Sponsors, co-fondation de la branche</p></div></div>
+        <div class="ligne"><span class="quand"><span class="afournir">dates</span></span><div><h3>BAIC</h3><p>Co-responsable Formation &amp; Montée en compétences IA</p></div></div>
+        <div class="ligne"><span class="quand"><span class="afournir">dates</span></span><div><h3>Centrale Diversity Council</h3><p>Bénin <span class="afournir">rôle</span></p></div></div>
+        <div class="ligne"><span class="quand">Langues</span><div><h3>Français, anglais</h3><p>Langue maternelle ; anglais solide</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact" aria-labelledby="t-contact">
+    <div class="contact-fond">
+      <span class="contact-legende-photo">Photo pleine largeur : mosquée Hassan II à l'heure bleue (source et droits à fournir)</span>
+      <div class="carte">
+        <span class="etiquette">04 · Contact</span>
+        <h2 id="t-contact">Un problème à reformuler ? Parlons-en.</h2>
+        <p><span class="afournir">titre de travail, à valider</span></p>
+        <div class="adresse"><code><span class="afournir">adresse e-mail</span></code><button class="copier" type="button">Copier l'adresse</button></div>
+        <div class="actions">
+          <a class="bouton bouton-principal" href="#">Me contacter</a>
+          <a class="bouton bouton-secondaire" href="#">Télécharger le CV</a>
+        </div>
+        <p style="margin:24px 0 0"><a href="#">LinkedIn</a> <span class="afournir">adresse du profil</span></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><span>Serge-Désiré Zola</span><span>FR · EN</span></footer>
+
+<script>
+document.querySelectorAll('[data-photo]').forEach(b=>b.addEventListener('click',()=>{
+  const v=b.dataset.photo;
+  document.querySelectorAll('[data-photo]').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  document.getElementById('contact').classList.toggle('sans-photo',v!=='contact');
+  document.getElementById('bloc-parcours').classList.toggle('avec-photo-parcours',v==='parcours');
+}));
+</script>
+</body>
+</html>

@@ -11,12 +11,12 @@ Une question à la fois. Quand elle est tranchée, la réponse part dans le docu
 
 ## Phase 4, architecture
 
-- [ ] Outil de mesure : PostHog (base de données sur un an) ou Clarity (gratuit, 30 jours d'historique) ?
+- [x] ~~Outil de mesure~~ → PostHog (04-architecture, section 5)
 
 ## Phase 3, design system
 
-- [ ] Fond sombre (logique Soho), clair (logique BCG), ou les deux ?
-- [ ] Tes couleurs.
+- [x] ~~Fond sombre, clair, ou les deux~~ → fond clair, logique BCG (03-design-system, section 2)
+- [x] ~~Tes couleurs~~ → accent terracotta #A63D1F (03-design-system, section 3)
 - [ ] Lieux à ancrer visuellement (Casablanca, Bénin ?) et avec quelles images.
 
 ## Phase 2, contenu (John) — à préparer en priorité, délai du 11 janvier 2027
@@ -40,3 +40,12 @@ Une question à la fois. Quand elle est tranchée, la réponse part dans le docu
 - [x] ~~Personnalité : v1 ou v2~~ → « Souhaitable » : en v1 si prêt le 4 janvier, sinon v2 (02-prd, section 7)
 - [x] ~~Projets non aboutis~~ → « Plus tard », v2 (02-prd, section 7)
 - [ ] Preuves tierces : « Souhaitable », à fournir avant le 4 janvier sinon v2 (02-prd, section 7) — lesquelles peux-tu récupérer ?
+
+## Phase 3, design system — écarts avec ta base de connaissances (03-design-system, section 1 bis)
+
+- [ ] E1 · Garder Inter pour le texte, ou une autre sans-serif gratuite ? (ta base l'écarte en section 9 et la cite en section 10)
+- [ ] E2 · Une seule police, ou serif pour les titres + sans-serif pour le texte ?
+- [ ] E3 · Les chiffres clés en terracotta, ou l'accent réservé à ce qui se clique ?
+- [ ] E4 · Une troisième couleur, « celle qui fait la différence » ?
+- [ ] E5 · Les dégradés de ta section 1 sont-ils autorisés ?
+- [ ] E8 · Que veut dire « rabbit photo timber / photos avec des lunettes (pâté rouge) » ?

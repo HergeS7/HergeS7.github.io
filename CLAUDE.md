@@ -4,18 +4,24 @@ Site portfolio personnel : consultant en stratégie avec un angle IA et transfor
 
 ## Méthode
 
-Charger le skill `site-playbook` au début de chaque phase. Phase en cours : **3, design system** (agent Sally). Phases 0, 1 et 2 validées.
+Charger le skill `site-playbook` au début de chaque phase. Phase en cours : **5, découpage** (agent Sofia), pas encore commencée. Phases 0, 1, 2 et 4 validées. Phase 3 (design system, Sally) ouverte en parallèle : maquette v1 refusée, Serge doit fournir ses références visuelles.
 Règles immuables : `docs/constitution.md`. Les lire avant de coder.
 
 ## Documents
 
 - `docs/00-brief.md` … `docs/08-deploiement.md` : un document par phase (voir le playbook).
 - `docs/questions.md` : questions ouvertes pour Serge.
+- `docs/design/base-connaissances.md` : base de connaissances design fournie par Serge. À lire avant toute maquette, tout composant ou toute décision visuelle. Ne pas la modifier sans son accord ; ses écarts avec les décisions sont suivis dans `docs/03-design-system.md`, section 1 bis.
 - Lire un document seulement quand la tâche en a besoin.
 
 ## Stack et commandes
 
-À définir en phase 4. Ne rien installer avant.
+Décidé en phase 4 (`docs/04-architecture.md`) : Astro, React et Tailwind CSS seulement là où un composant les demande, publié sur GitHub Pages (`herges7.github.io`, dépôt `HergeS7.github.io`) par GitHub Actions. Mesure : PostHog Cloud EU, chargé seulement après consentement.
+
+Rien n'est installé avant la phase 6. Commandes prévues (standard d'Astro, à confirmer et compléter à l'installation) :
+- `npm run dev` : site en local pendant le travail
+- `npm run build` : construction du site (doit passer sans erreur avant chaque commit)
+- `npm run preview` : aperçu du site construit
 
 ## Façon de travailler avec Serge
 
